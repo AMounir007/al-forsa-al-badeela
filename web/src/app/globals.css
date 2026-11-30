@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: 248 250 252;
+  --surface: 255 255 255;
+  --border: 226 232 240;
+  --fg: 15 23 42;
+  --muted: 71 85 105;
+  --primary: 15 118 110;
+  --primary-fg: 255 255 255;
+  --positive: 21 128 61;
+  --negative: 185 28 28;
+  --chart-1: #0f766e;
+  --chart-2: #b45309;
+  --chart-3: #4338ca;
+  --chart-4: #be185d;
+}
+.dark {
+  color-scheme: dark;
+  --bg: 2 6 23;
+  --surface: 15 23 42;
+  --border: 51 65 85;
+  --fg: 241 245 249;
+  --muted: 148 163 184;
+  --primary: 45 212 191;
+  --primary-fg: 2 6 23;
+  --positive: 74 222 128;
+  --negative: 248 113 113;
+  --chart-1: #2dd4bf;
+  --chart-2: #fbbf24;
+  --chart-3: #a5b4fc;
+  --chart-4: #f9a8d4;
+}
+
+body {
+  @apply bg-bg text-fg font-sans antialiased;
+}
+:focus-visible {
+  @apply outline outline-2 outline-offset-2 outline-primary;
+}
+/* Recharts text follows the theme. */
+.recharts-text,
+.recharts-legend-item-text {
+  fill: rgb(var(--fg));
+  color: rgb(var(--fg));
+}
+.recharts-tooltip-wrapper .recharts-default-tooltip {
+  background-color: rgb(var(--surface)) !important;
+  border-color: rgb(var(--border)) !important;
+  color: rgb(var(--fg));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "الفرصة البديلة",
+  "short_name": "الفرصة",
+  "description": "اكتشف فرصتك البديلة.. خطط ميزانيتك وقارن استثماراتك بذكاء",
+  "lang": "ar",
+  "dir": "rtl",
+  "id": "/",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#020617",
+  "theme_color": "#0f766e",
+  "categories": ["finance", "education"],
+  "prefer_related_applications": false,
+  "icons": [
+    { "src": "/icons/icon.svg", "sizes": "192x192 512x512", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "/icons/icon-maskable.svg", "sizes": "192x192 512x512", "type": "image/svg+xml", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "أين تذهب أموالك؟", "url": "/#budget" },
+    { "name": "محرك الفرصة البديلة", "url": "/#simulator" }
+  ]
+}
